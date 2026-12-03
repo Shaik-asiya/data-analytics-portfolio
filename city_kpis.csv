@@ -1,0 +1,3 @@
+city,orders,compliant_orders,avg_delivery_min,median_delivery_min,p90_delivery_min,compliance_pct,non_compliant_pct
+Bengaluru,6532,307,14.29808634415187,13.9,17.9,4.6999387630128595,95.30006123698715
+Mumbai,7087,356,14.319415831804712,13.9,17.9,5.023282065754198,94.9767179342458
